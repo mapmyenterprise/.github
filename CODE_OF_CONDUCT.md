@@ -37,7 +37,7 @@ This Code of Conduct applies within all community spaces, and also applies when 
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement at the contact address listed in the [imprint](https://mapmyenterprise.com/imprint/) (or, if you prefer, a private message to a maintainer listed in [GOVERNANCE.md](https://github.com/mapmyenterprise/mapmyenterprise/blob/main/GOVERNANCE.md)). All complaints will be reviewed and investigated promptly and fairly.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement at the contact address listed in the [imprint](https://mapmyenterprise.com/imprint/) (or, if you prefer, a private message to a maintainer listed in [GOVERNANCE.md](https://github.com/mapmyenterprise/mme/blob/main/GOVERNANCE.md)). All complaints will be reviewed and investigated promptly and fairly.
 
 All community leaders are obligated to respect the privacy and security of the reporter of any incident.
 
